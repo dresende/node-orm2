@@ -2,6 +2,7 @@
 *.njsproj
 *.nodevsdbg
 *~
+.coverage
 .DS_Store
 .idea
 .nyc_output

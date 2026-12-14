@@ -22,7 +22,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: ['14', '16', '18', '20', '22']
+        node-version: ['14', '16', '18', '20', '22', '24', '26']
 
     name: test on nodejs ${{ matrix.node-version }}
 
@@ -62,10 +62,10 @@ jobs:
         env:
           PGPASSWORD: postgres
 
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
       - name: install node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v2
+        uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node-version }}
           cache: 'npm'

@@ -1,3 +1,8 @@
+### v8.0.2
+- Bump node-sql-ddl-sync to resolve npm audit for lodash ([864](../../pull/864))
+- Whitelist join types - node-sql-query dresende/node-sql-query#64
+- Add node 24 & 26 to test matrix
+
 ### v8.0.1
 - Remove usage of deprecated `util.isDate` in `sql-query` ([863](../../pull/863))
 - Add node 20 & 22 to test matrix

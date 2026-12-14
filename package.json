@@ -12,7 +12,7 @@
     "sqlite",
     "mongodb"
   ],
-  "version": "8.0.1",
+  "version": "8.0.2",
   "license": "MIT",
   "homepage": "http://dresende.github.io/node-orm2",
   "repository": "http://github.com/dresende/node-orm2.git",
@@ -65,10 +65,10 @@
     "bluebird": "3.5.1",
     "enforce": "0.1.7",
     "hat": "0.0.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "path-is-absolute": "1.0.1",
-    "sql-ddl-sync": "0.3.18",
-    "sql-query": "0.1.28"
+    "sql-ddl-sync": "0.4.1",
+    "sql-query": "0.1.29"
   },
   "devDependencies": {
     "c8": "~8.0.0",
